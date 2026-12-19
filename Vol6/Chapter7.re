@@ -505,7 +505,7 @@ Psyche and Mako were walking around the city while talking to each other. Psyche
 
 Here and there people started to loudly discuss them. These two players from the Hall of Fame of Royal Road were widely known in the game.
 
-Psyche and Mako, who were used to such reactions, weren’t paying any attention. And though they weren’t actively showing off their power, every player who was looking at them got there impression that there was nothing these two could not do.
+Psyche and Mako, who were used to such reactions, weren’t paying any attention. And though they weren’t actively showing off their power, every player who was looking at them got the impression that there was nothing these two could not do.
 
 “Psyche, you remember that game we used to play?”
 
@@ -517,13 +517,13 @@ Psyche and Mako, who were used to such reactions, weren’t paying any attention
 
 “Yeah. About that bastard. He was the only one to get ahead of me and humiliate me.”
 
-A lot of best players of Continent of Magic were playing royal Road now. And most of them were looking for Weed.
+A lot of best players of Continent of Magic were playing Royal Road now. And most of them were looking for Weed.
 
 Not so long ago, the old and dusty secrets of Continent of Magic were being discovered because of Weed. He was always hunting alone in the most dangerous locations of the game, and his fame was absolute.
 
-Mako and Psyche, like many others, were zealously following in his footsteps. Many times they watched from his hunt from a distance, and they saw that, even though he cleared out the most dangerous areas of the game without fail, he always fought like his life was at stake.
+Mako and Psyche, like many others, were zealously following in his footsteps. Many times they watched his hunt from a distance, and they saw that, even though he cleared out the most dangerous areas of the game without fail, he always fought like his life was at stake.
 
-When he was entered a dungeon, he always efficiently slew every monster inside. Players that were following him were trembling in excitement, seeing how every strike took an enemy life.
+When he was entered a dungeon, he always efficiently slew every monster inside. Players who followed him trembled in excitement, seeing how every strike took an enemy life.
 
 Back then Weed was considered the most dangerous and most successful player, someone who never gave up, but always kept going ahead, fighting and winning. That’s why everyone called him the Dark Knight.
 
@@ -541,7 +541,7 @@ Small herds of wild horses existed on the Plains of Despair, but only players of
 
 But Sculptors didn’t have any abilities related to horses. Even druids could use ‘Wolf Spirit’ and bards could soothe them with their singing. But sculptors...
 
-‘Sculpting is really a profession that thrives only through hard work.’ After crossing Plains of Despair, Weed confirmed what he already suspected about the Sculptor profession.
+‘Sculpting is really a profession that thrives only through hard work.’ After crossing the Plains of Despair, Weed confirmed what he already suspected about the Sculptor profession.
 
 "Hya! Let’s see how fast you can run!"
 
@@ -557,11 +557,11 @@ Psyche smiled slightly and continued. “That means I was right. It was you, who
 
 Weed didn’t have enough time to work for a couple silver coins, so he decided to lie. Some extra profit was always welcome, but right now he had an important quest waiting for him, with, hopefully, a great reward.
 
-“But we have an emergency. We need those figurines right now. Could you please help us?”
+“But we have an emergency. We need these figurines right now. Could you please help us?”
 
 “I’m sorry, but that’s impossible. Ask another sculptor.” Weed refused abruptly, showing that he was not going to continue this conversation.
 
-But Psyche, seeing that the situation was developing in a wrong direction, handed him a small gem.
+But Psyche, seeing that the situation was developing in the wrong direction, handed him a small gem.
 
 “We already talked to other sculptors. They say that we need a Sculptor with an intermediate skill level. Only such a sculptor would be able to carve us the necessary figurines.”
 
@@ -593,7 +593,7 @@ Weed was saying this with the crystal clear eyes of the most honest man in the w
 
 “Oh! I hadn’t thought about it that way. In that case, if you make us the figurines, we’ll add another gem to your reward. Can you make them from this material?” Psyche took out seven red stones. 
 
-With the valuables in the open, she was warily examining the surroundings. The monk put his hand on the sword handle. If they noticed any suspicious movements, they’d immediately get rid of the sculptor.
+With the valuables in the open, she was warily examining the surroundings. The monk put his hand on his sword handle. If they noticed any suspicious movements, they’d immediately get rid of the sculptor.
 
 But Weed was only looking at the stones.
 

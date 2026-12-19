@@ -2,7 +2,7 @@
 
 Once Weed finished his business in Rosenheim Kingdom, he headed into the Plains of Despair again. This time, he was riding a horse. It was a cheap, common breed, known for its short stature, short and muscular legs, and good endurance.
 
-People who wanted to make an impression, were usually picking a horse of pure black or white color. But Weed certainly wasn’t one of them, so he chose a simple brown one.
+People who wanted to make an impression would usually pick a horse of pure black or white color. But Weed certainly wasn’t one of them, so he chose a simple brown one.
 
 “Okay. Let’s go. Come on, run!”
 
@@ -16,9 +16,9 @@ He was enjoying the fast and comfortable journey. Now Weed could understand why 
 
 Though he only spent 3 gold on it, he had to constantly justify his new purchase to not feel regret. He was doing everything to suppress his greedy nature.
 
-But whatever his justification, the horse really was a worth investment, as it allowed him to travel a lot faster than even when he was using Quadruped Run skill.
+But whatever his justification, the horse really was a worthy investment, as it allowed him to travel a lot faster than even when he was using Quadruped Run skill.
 
-In a single day he reached the border and passed into the Plains of Despair, then he changed direction and started to move in a strange pattern. The plains had passable terrain and great visibility in every direction, but Weed moved unusually: he rode to the south-east for an hour, then made a sharp turn and rode another hour to north-east.
+In a single day he reached the border and passed into the Plains of Despair, then he changed direction and started to move in a strange pattern. The plains had passable terrain and great visibility in every direction, but Weed moved unusually: he rode to the south-east for an hour, then made a sharp turn and rode another hour to the north-east.
 
 Making such zigzags, he was gradually making his way to the east towards the fortress of Dark Elves, though he had to spend his valuable time on meaningless wandering.
 
@@ -60,7 +60,7 @@ Players from the hunting party were watching him ride away.
 
 “Really, there are people who like to travel alone everywhere.”
 
-However Pluto, Oberon, Hyacinth and a couple other veterans weren’t so quick with conclusions. Weed’s behavior wasn’t that of a person who was going to die in near future.
+However Pluto, Oberon, Hyacinth and a couple other veterans weren’t so quick with conclusions. Weed’s behavior wasn’t that of a person who was going to die in the near future.
 
 A few thoughts flashed in Oberon’s mind. He remembered how they encountered Soulless Wolves right after passing the border, and how they'd seen a strange Orc who picked up all the items left after the fight.
 
@@ -104,7 +104,7 @@ After a day of constant galloping, the horse started to foam at the corners of i
 
 Usually, horse owners took care of their rides: stroking them, comforting them, feeding carrots to them, and of course letting them rest when they were tired.
 
-Weed was rushing his horse instead. “Come on, run. You can do it. You belong to a species of runners after all, and aren't you disappointed that you never actually reached your limit?”
+Weed was rushing his horse instead. “Come on, run. You can do it. You belong to a species of runners after all, and won't you be disappointed that you never actually reached your limit?”
 
 After that, he suddenly started to thump out a tempo on the horse’s back. And it did start running a bit faster, expending the little power it still had. But after some time the speed started to drop again.
 
@@ -168,7 +168,7 @@ While running up the hill, Weed noticed something at the edge of his field of vi
 
 That was one of the few kinds of monsters that didn’t live on some set territory. Plains Hunters roamed all over the Plains of Despair, hunting people and even, occasionally, monsters.
 
-Villagers said that they were around level 320, and were formed when warriors got cursed by a dark spell and turned into monsters with large health pool and an unpleasant ability to reduce a player’s max health a bit with every hit.
+Villagers said that they were around level 320, and were formed when warriors got cursed by a dark spell and turned into monsters. They had a large health pool and an unpleasant ability to reduce a player’s max health a bit with every hit.
 
 That last feature made them incredibly hard to fight against.
 
@@ -210,7 +210,7 @@ He froze with a glaive lifted in a striking position. If anyone had been watchin
 
 @<embed>{|html|<hr/>}
 
-After leaving the Rosenheim Kingdom, Seoyoon went on a long journey before reaching the Plains of Despair.
+After leaving the Rosenheim Kingdom, Seoyoon had gone on a long journey before reaching the Plains of Despair.
 
 Her class was Berserker, which allowed her to master all kinds of weapons. However, her real power showed when fights dragged on for a long time. Instead of getting tired like a normal player, the Berserker profession allowed her to recover her stamina and even get stronger over time as long as she kept killing enemies.
 
